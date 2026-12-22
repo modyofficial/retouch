@@ -1,0 +1,14 @@
+.history-button{width:30px;height:30px;display:grid;place-items:center;border:1px solid #2c2d31;background:#1a1b1e;border-radius:7px;color:#b8b8be}
+.history-button:disabled{opacity:.35;cursor:default}
+.bottom-actions{display:flex;align-items:center;gap:12px}
+.layers-panel{position:absolute;z-index:5;right:16px;bottom:16px;width:min(275px,calc(100vw - 32px));padding:12px;background:#1b1c20ee;border:1px solid #424249;border-radius:11px;box-shadow:0 15px 45px #0008;backdrop-filter:blur(18px)}
+.layers-panel-head{display:flex;align-items:center;justify-content:space-between;padding:0 2px 8px;border-bottom:1px solid #35363a;font-size:11px}
+.layers-panel-head button{width:24px;height:24px;border-radius:5px;background:#292a2e;color:#bfc0c5;font-size:18px;line-height:1}
+.layer-row{height:38px;display:flex;align-items:center;gap:9px;border-bottom:1px solid #2b2c30;color:#d5d4d9;font-size:10px}
+.layer-row:last-child{border-bottom:0}
+.layer-dot{width:8px;height:8px;border-radius:3px;background:linear-gradient(135deg,#61d9e9,#e56bbe)}
+.layer-row>span:nth-child(2){flex:1}
+.layer-row button{width:27px;height:26px;display:grid;place-items:center;background:transparent;color:#e48acb;border-radius:5px}
+.layer-row button[aria-pressed=false]{color:#67676e}
+.layers.active{color:#ec8bcd}
+@media(max-width:760px){.bottom-actions{gap:8px}.layers-panel{right:10px;bottom:10px}.history-button{width:27px;height:28px}.canvas-actions{gap:4px}.tool-button{padding:0 7px}}
